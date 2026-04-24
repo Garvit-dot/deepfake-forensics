@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Data (VERY IMPORTANT)
+data/
+*.zip
+*.mp4
+
+# Models & checkpoints
+experiments/checkpoints/
+*.pth
+
+# Logs
+experiments/logs/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
